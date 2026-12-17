@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+torch
+catboost
+sentence-transformers
+datasketch
+requests

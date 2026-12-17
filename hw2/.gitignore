@@ -1,0 +1,15 @@
+data/
+*.gz
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.bin
+*.cbm
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.cache/
